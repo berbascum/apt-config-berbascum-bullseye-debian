@@ -1,0 +1,3 @@
+Package: *
+Pin: release o=berbascum, n=bullseye, a=debian
+Pin-Priority: 1000
